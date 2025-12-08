@@ -41,7 +41,7 @@ export default function App() {
       style={styles.camera}
       onBarcodeScanned={scanned ? undefined : handleBarcodeScanned}
       barcodeScannerSettings={{
-          barCodeTypes: ['ean-8', 'ean-13'],
+          barcodeTypes: ['ean8', 'ean13'],
       }}
        />
       <View style={styles.buttonContainer}>
